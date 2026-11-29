@@ -24,7 +24,7 @@ Reno is a personal engineering project for learning.
 - Wheel selection requirements, in priority order: (1) a matching model on GrabCAD is mandatory; the user accepts a modest tire-size change to meet this; (2) the tire and bolt-on rim must be sold preassembled. Verify both before recommending a product. Drive-system compatibility with the user's custom hub is also required. Do not present separate tire/rim/tube purchases as meeting the requirement.
 - Selected wheel specifications: tire outside diameter 408.94 mm, section width 116.84 mm; rim 203.2 mm diameter x 95.25 mm bead width; four lugs on a 101.6 mm bolt circle; center bore 63.5 mm; zero offset; 1/2-20 wheel studs. Loaded tire radius and effective rolling radius are not established by the published outside diameter.
 - User supplied GrabCAD reference files in Downloads, `WHEEL, TRAILER 16in.STEP` and `WHEEL, TRAILER.PDF`. Inspection found the STEP's lug centers at x/y = +/-1.4375 inches, giving a 103.273 mm bolt circle, versus AM30000's specified 101.6 mm. The drawing specifies a matching 63.5 mm center opening and 406.4 mm tire diameter versus the product's 408.94 mm. CAD is a packaging reference, not an exact rim match; offset and lug seats remain unverified.
-- The user intends electromagnets to replace both the spring and damper, and proposed opposite facing poles. Clarify attraction versus repulsion and how damping will be provided before assuming an actuator layout.
+- The user removed electromagnetic suspension from the project requirements. The current suspension design uses an air shock for springing and damping, with a dedicated pump, fill valve, and vent valve at each corner for ride-height adjustment, as described in README.md. Do not reintroduce the superseded electromagnet concept.
 - The Rev A motor baseline below supersedes the earlier stepper-drive concept. Preserve the detailed engineering plan as a reference and do not expand the workbook merely because the scope has been clarified.
 
 ## Reno X Rev A motor and sensing baseline
@@ -40,7 +40,7 @@ Recorded from the user's summary of their separate ChatGPT conversation on 2026-
 
 ## Pneumatic component CAD
 
-- User-supplied pump and valve CAD was copied from Downloads to `CAD/Pneumatics` on 2026-11-28: `BODENFLO_BD-07A-M35L_12V.step` and `AirTAC 2P02506FIG STEP.stp`. Original Downloads files were retained. Names identify the supplied models; component performance, exact purchased variants, and any suspension architecture change have not been established here.
+- User-supplied pump and valve CAD was copied from Downloads to `CAD/Pneumatics` on 2026-11-28: `BODENFLO_BD-07A-M35L_12V.step` and `AirTAC 2P02506FIG STEP.stp`. Original Downloads files were retained. Names identify the supplied models; component performance and exact purchased variants have not been established here.
 
 ## Spreadsheet editing and sync
 

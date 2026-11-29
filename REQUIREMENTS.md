@@ -6,16 +6,16 @@ Reno has three rover prototype phases, each with a main new technology. Detailed
 
 ## X-Phase Proto
 
-**Main new technology:** Electromagnetic active suspension.
+**Main new technology:** Adjustable air suspension.
 
-**Purpose:** Develop electromagnetic active suspension, beginning with a single-wheel bench prototype.
+**Purpose:** Develop adjustable air suspension, beginning with a single-wheel bench prototype.
 
 ### Requirements
 
 - Define the frame dimensions and suspension mounting locations.
 - Select an off-the-shelf tire, wheel, and compatible hub.
 - Use a double wishbone suspension with upper and lower arms and a wheel upright.
-- Investigate replacing the mechanical spring and damper with electromagnets. The proposed concept uses opposite facing poles; the force arrangement and damping method remain to be defined.
+- Use an air shock for springing and damping, with a dedicated pump, fill valve, and vent valve at each corner for ride-height adjustment.
 - Build one complete wheel and suspension assembly for bench development.
 
 ### Working rover dimensions
